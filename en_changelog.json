@@ -1,6 +1,22 @@
 {
   "updates": [
     {
+      "date": "2026-11-30 13:34:26",
+      "files": [
+        {
+          "file": "en_gatya.tsv",
+          "additions": 1,
+          "deletions": 1,
+          "added": [
+            "20261126\t1100\t20261212\t0\t150700\t999999\t0\t0\t4\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t\t\t52\t0\t0\t0\t1300\t0\t5000\t0\t3000\t0\t500\t1\t200\t0\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw \t more times from this Event to guarantee a Limited Hero!\t0\t5\tfr\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw \t more times from this Event to guarantee a Limited Hero!\tit\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw \t more times from this Event to guarantee a Limited Hero!\tde\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw \t more times from this Event to guarantee a Limited Hero!\tes\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw \t more times from this Event to guarantee a Limited Hero!\tth\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw \t more times from this Event to guarantee a Limited Hero!\t0\t0"
+          ],
+          "removed": [
+            "20261126\t1100\t20261212\t0\t150700\t999999\t0\t0\t4\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t\t\t52\t0\t0\t0\t1300\t0\t5000\t0\t3000\t0\t500\t1\t200\t0\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw\t more times from this Event to guarantee a Limited Hero!\t0\t5\tfr\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw\t more times from this Event to guarantee a Limited Hero!\tit\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw\t more times from this Event to guarantee a Limited Hero!\tde\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw\t more times from this Event to guarantee a Limited Hero!\tes\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw\t more times from this Event to guarantee a Limited Hero!\tth\tUse Power Pellets to draw from limited PAC-MAN Collab Capsules until 12/11!\tDraw\t more times from this Event to guarantee a Limited Hero!\t0\t0"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-26 16:21:42",
       "files": [
         {
@@ -461,20 +477,6 @@
           "removed": [
             "20261022\t1100\t20261025\t1100\t150700\t999999\t0\t0\t52601\t853\t0\t\t\t1\t0\t0\t5\tfr\t\t\tit\t\t\tde\t\t\tes\t\t\tth\t\t\t0\t0\t0"
           ]
-        }
-      ]
-    },
-    {
-      "date": "2026-10-22 15:21:42",
-      "files": [
-        {
-          "file": "en_item.tsv",
-          "additions": 1,
-          "deletions": 0,
-          "added": [
-            "20261022\t1100\t20261025\t1100\t150700\t999999\t0\t0\t52601\t853\t0\t\t\t1\t0\t0\t5\tfr\t\t\tit\t\t\tde\t\t\tes\t\t\tth\t\t\t0\t0\t0"
-          ],
-          "removed": []
         }
       ]
     }
