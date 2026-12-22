@@ -1,6 +1,44 @@
 {
   "updates": [
     {
+      "date": "2026-12-22 14:10:38",
+      "files": [
+        {
+          "file": "en_sale.tsv",
+          "additions": 0,
+          "deletions": 1,
+          "added": [],
+          "removed": [
+            "20261221\t1100\t20270122\t1100\t160000\t999999\t0\t0\t1\t5014\t0"
+          ]
+        },
+        {
+          "file": "en_gatya.tsv",
+          "additions": 0,
+          "deletions": 3,
+          "added": [],
+          "removed": [
+            "20261214\t1100\t20261218\t1100\t150700\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1067\t150\t0\t16384\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\tAkane Tounji added! An awesome variety pack of crazy Cats!\t0\t5\tfr\tAkane Tounji ajoutée ! Un choix incroyable de Chats cinglés !\tit\tAggiunta  Akane Tounji! Ampia varietà di Gatti pazzi!\tde\tEinheit „Akane Tounji“ hinzugefügt! Eine Super-Sortiment verrückter Katzen!\tes\t¡Unidad «Akane Tounji»! ¡Un montón de gatos!\tth\tเพิ่มยูนิตใหม่ อากาเนะ โทอึนจิ! แพ็กรวมแมวเพี้ยนสุดเจ๋ง!\t0\t0",
+            "20261214\t1100\t20261218\t1100\t150700\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t986\t150\t0\t16384\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\tMamoluga added! Unstoppable Eldritch Cats(?)!\t0\t0\t5\tfr\tMamoluga ajoutée ! Chats (?) surnaturels invincibles !\tit\tAggiunta  Mamoluga! Gatti arcani (?) inarrestabili!\tde\tEinheit „Mamoluga“ hinzugefügt! Unaufhaltsame schaurige Katzen(?)!\tes\t¡Unidad «Mamoluga»! ¡Gatos de Eldritch!\tth\tเพิ่มยูนิตใหม่ มาโมลูก้า! แมวเอลดริตช์เกินต้าน (?)!\t0\t0\t0",
+            "20261218\t1100\t20261221\t1100\t160000\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t979\t150\t0\t16384\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\tMighty Morta-Loncha added! Ultimate anti-Zombie firepower!\t0\t0\t5\tfr\tPuissant lance-obus ajoutée ! Puissance de feu anti-zombie ultime !\tit\tAggiunta  Obice possente! Potenza anti-zombi finale!\tde\tEinheit „Mächtige Morta-Loncha“ hinzugefügt! Ultimative Feuerkraft gg. Zombies!\tes\t¡Unidad «Gatomortero Brutal»! ¡Poder antizombi!\tth\tเพิ่มยูนิตใหม่ มอร์ต้า-ลอนค่าจอมพลัง! กำลังต่อสู้ต้านซอมบี้แบบสุดยอด!\t0\t0\t0"
+          ]
+        },
+        {
+          "file": "en_item.tsv",
+          "additions": 2,
+          "deletions": 2,
+          "added": [
+            "20261218\t1100\t20300101\t1100\t160000\t999999\t0\t0\t52645\t301\t0\t\t\t7\t0\t0\t0\t0\t0\t0",
+            "20261218\t1100\t20300101\t1100\t160000\t999999\t0\t0\t52646\t302\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
+          ],
+          "removed": [
+            "20261218\t1100\t20300101\t1100\t160000\t999999\t0\t0\t52645\t301\t0\t\t\t7\t0\t0\t5\tfr\t\t\tit\t\t\tde\t\t\tes\t\t\tth\t\t\t0\t0\t0",
+            "20261218\t1100\t20300101\t1100\t160000\t999999\t0\t0\t52646\t302\t0\t\t\t7\t0\t0\t5\tfr\t\t\tit\t\t\tde\t\t\tes\t\t\tth\t\t\t0\t0\t0"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-16 23:13:10",
       "files": [
         {
@@ -592,33 +630,6 @@
             "20261005\t1100\t20261016\t1100\t150600\t999999\t0\t0\t52579\t821\t0\t\t\t300\t2\t0\t5\tfr\t\t\tit\t\t\tde\t\t\tes\t\t\tth\t\t\t0\t0\t0",
             "20261021\t000\t20261028\t000\t150600\t999999\t0\t0\t52589\t35056\t0\tKoneko Music Festival Login Bonus (Lv. 5)\tCelebrate the Music Festival through 10/27!<br>Rewards will be upgraded according to Lv!\t7\t0\t1\t5\tfr\tBonus de connexion du Festival de musique de Koneko (Niv. 5)\tProfite du Festival jusqu'au 27/10 !<br>Les récompenses s'améliorent avec le niveau !\tit\tBonus accesso Koneko Music Festival (liv. 5)\tCelebra il festival musicale fino al 10/27!<br>Le ricompense saranno migliori in base al livello!\tde\tKoneko-Musikfestival-Anmeldebonus (St. 5)\tFeiere das Musikfestival bis zum (27.10.)!<br>Belohnungen werden mit der Stufe verbessert!\tes\tBonus de lealtad Festival de la Música de Koneko (nvl. 5)\t¡Celébralo hasta el 27/10!<br>¡Los premios mejorarán según el nivel!\tth\tโบนัสล็อกอินเทศกาลดนตรีโกเนโกะ (เลเวล 5)\tฉลองเทศกาลดนตรีจนถึง 27/10!<br>รางวัลจะถูกอัปเกรดตามเลเวล!\t0\t0\t0",
             "20261025\t000\t20261028\t000\t150600\t999999\t0\t0\t52590\t35057\t0\tKoneko Music Festival Login Bonus (Lv. MAX)\tCelebrate the Music Festival with a 100 Cat Food gift each day until 10/27!!\t7\t0\t1\t5\tfr\tBonus de connexion du Festival de musique de Koneko (Niv. MAX)\tProfite du Festival de musique avec 100 Miam offerts par jour<br>jusqu'au 27/10 !!!\tit\tBonus accesso Koneko Music Festival (Liv. MAX)\tCelebra il Music Festival con 100 Friskat in omaggio<br> ogni giorno fino al 10/27!!\tde\tKoneko-Musikfestival-Anmeldebonus (St. MAX)\tFeiere das Musikfestival bis zum (27.10.) mit 100 Katzenbatzen täglich!\tes\tBonus de lealtad Festival de la Música de Koneko (nvl. máx.)\t¡Celébralo hasta el 27/10<br>con regalos de 100 Friskas todos los días!\tth\tโบนัสล็อกอินเทศกาลดนตรีโกเนโกะ (เลเวลสูงสุด)\tฉลองเทศกาลดนตรีด้วยของขวัญอาหารแมว 100 กระป๋องทุกวันจนถึง 27/10!\t0\t0\t0"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-10-26 16:28:37",
-      "files": [
-        {
-          "file": "en_sale.tsv",
-          "additions": 1,
-          "deletions": 1,
-          "added": [
-            "20261028\t1100\t20300101\t0\t150700\t999999\t0\t0\t1\t114\t0"
-          ],
-          "removed": [
-            "20260915\t1100\t20300101\t0\t150600\t999999\t0\t0\t1\t114\t0"
-          ]
-        },
-        {
-          "file": "en_item.tsv",
-          "additions": 1,
-          "deletions": 1,
-          "added": [
-            "20261027\t1100\t20261103\t000\t150700\t999999\t0\t0\t2536\t203\t1\tNew Update Reward!\tThanks for picking up Version 15.7!<br>Enjoy a Rare Ticket to celebrate!\t7\t0\t0\t5\tfr\tRécompense de mise à jour !\tMerci d’avoir téléchargé la version 15.7 !<br>Reçois un ticket rare pour fêter ça !\tit\tRicompensa aggiornamento!\tGrazie per essere passato alla versione 15.7!<br>Ecco un biglietto raro per festeggiare!\tde\tNeues-Update-Belohnung!\tDu spielst jetzt Version 15.7!<br>Zur Belohnung erhältst du dieses seltene Ticket!\tes\tPremio de actualización\tGracias por instalar la versión 15.7.<br>¡Disfruta de un tique raro!\tth\tรางวัลอัปเดตใหม่!\tขอขอบคุณที่เลือกเวอร์ชัน 15.7!<br>รับตั๋วแรร์ไปฉลองได้เลย!\t0\t0\t0"
-          ],
-          "removed": [
-            "20261023\t0\t20261028\t0\t150700\t999999\t0\t0\t52601\t853\t0\t\t\t1\t0\t0\t0\t0\t0\t0"
           ]
         }
       ]
