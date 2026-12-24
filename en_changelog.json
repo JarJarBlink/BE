@@ -1,6 +1,23 @@
 {
   "updates": [
     {
+      "date": "2026-12-24 13:07:07",
+      "files": [
+        {
+          "file": "en_sale.tsv",
+          "additions": 2,
+          "deletions": 1,
+          "added": [
+            "20261224\t1100\t20300101\t0\t160001\t999999\t0\t0\t1\t114\t0",
+            "20261224\t1100\t20270122\t1100\t160001\t999999\t0\t0\t1\t5014\t0"
+          ],
+          "removed": [
+            "20261209\t1100\t20300101\t0\t160000\t999999\t0\t0\t1\t114\t0"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-22 23:41:41",
       "files": [
         {
@@ -527,20 +544,6 @@
           "added": [
             "20261107\t1100\t20261116\t1100\t150700\t999999\t0\t0\t1\t24054\t0",
             "20261107\t1100\t20261116\t1100\t150700\t999999\t0\t0\t1\t5003\t0"
-          ],
-          "removed": []
-        }
-      ]
-    },
-    {
-      "date": "2026-11-02 17:08:49",
-      "files": [
-        {
-          "file": "en_item.tsv",
-          "additions": 1,
-          "deletions": 0,
-          "added": [
-            "20261104\t1100\t20261116\t1100\t150700\t999999\t0\t0\t2537\t202\t1\tApology for Event Bug\t1 Cat Ticket has been sent as an apology for the bug involving  Halloween Party Missions.<br>Please check \"A Message From PONOS\" in the app for details.\t7\t0\t0\t5\tfr\tApology for Event Bug\t1 Cat Ticket has been sent as an apology for the bug involving  Halloween Party Missions.<br>Please check \"A Message From PONOS\" in the app for details.\tit\tApology for Event Bug\t1 Cat Ticket has been sent as an apology for the bug involving  Halloween Party Missions.<br>Please check \"A Message From PONOS\" in the app for details.\tde\tApology for Event Bug\t1 Cat Ticket has been sent as an apology for the bug involving  Halloween Party Missions.<br>Please check \"A Message From PONOS\" in the app for details.\tes\tApology for Event Bug\t1 Cat Ticket has been sent as an apology for the bug involving  Halloween Party Missions.<br>Please check \"A Message From PONOS\" in the app for details.\tth\tApology for Event Bug\t1 Cat Ticket has been sent as an apology for the bug involving  Halloween Party Missions.<br>Please check \"A Message From PONOS\" in the app for details.\t0\t0\t0"
           ],
           "removed": []
         }
